@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAYE Calculator – Zambia Revenue Authority</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://www.zra.org.zm/wp-content/uploads/2023/09/ZRA-logo-01.png" alt="Zambia Revenue Authority">
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Tax Payer Charter</a></li>
+                        <li><a href="#">Tenders</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </nav>
+                <div class="login-section">
+                    <a href="#" class="login-link">LOGIN</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <nav class="golden-nav">
+        <div class="container">
+            <ul class="golden-nav-links">
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">REGISTRATIONS</a></li>
+                <li><a href="#">BUSINESS</a></li>
+                <li><a href="#">CUSTOMS</a></li>
+                <li><a href="#">PUBLICATIONS</a></li>
+                <li><a href="#">STATISTICS</a></li>
+                <li><a href="#">TAX PORTAL</a></li>
+                <li><a href="#">TAX TOOLS</a></li>
+                <li><a href="#">SMART INVOICE</a></li>
+                <li><a href="#">TAXPAYER RELATIONS</a></li>
+                <li class="search-icon"><a href="#">🔍</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div class="calculator-card">
+                    <div class="card-header">
+                        <h1>Paye Calculator</h1>
+                    </div>
+                    <div class="card-body">
+                        
+                        <div class="input-section">
+                            <div class="input-row">
+                                <label>Basic Pay</label>
+                                <input type="number" id="basic_pay" placeholder="0" step="0.01">
+                            </div>
+                            <div class="input-row">
+                                <label>Allowances</label>
+                                <input type="number" id="allowances" placeholder="Enter allowances" step="0.01">
+                            </div>
+                        </div>
+
+                        
+                        <div class="results-section">
+                            <div class="result-row">
+                                <span class="result-label">Gross/Taxable Pay</span>
+                                <span class="result-value">K <span id="gross_pay">0</span></span>
+                            </div>
+                            
+                            <div class="input-row">
+                                <label>Statutory Contribution</label>
+                                <input type="number" id="statutory_contribution" placeholder="Enter allowances" step="0.01">
+                            </div>
+
+                            <div class="result-row">
+                                <span class="result-label">Napsa 5%</span>
+                                <span class="result-value">K <span id="napsa">0</span></span>
+                            </div>
+                            
+                            <div class="result-row">
+                                <span class="result-label">National Health Insurance</span>
+                                <span class="result-value">K <span id="health_insurance">0</span></span>
+                            </div>
+                            
+                            <div class="result-row">
+                                <span class="result-label">Total Contributions</span>
+                                <span class="result-value">K <span id="total_contributions">0.00</span></span>
+                            </div>
+                            
+                            <div class="result-row">
+                                <span class="result-label">Total Tax Deductions</span>
+                                <span class="result-value">K <span id="total_tax_deductions">0.00</span></span>
+                            </div>
+                            
+                            <div class="result-row">
+                                <span class="result-label">Total Deductions</span>
+                                <span class="result-value">K <span id="total_deductions">0.00</span></span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="net-salary-section">
+                            <div class="net-salary-row">
+                                <span class="net-salary-label">Net Salary</span>
+                                <span class="net-salary-value">K <span id="net_salary">0.00</span></span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="tax-bands-section">
+                            <h3>PAYE TAX COMPUTATION BANDS 2026</h3>
+                            <div class="table-wrapper">
+                                <table class="tax-bands-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Tax Bands</th>
+                                            <th>Chargeable Income</th>
+                                            <th>Tax Rate</th>
+                                            <th>Tax Due</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>First K5,100.00 @</td>
+                                            <td>70.00</td>
+                                            <td>0%</td>
+                                            <td>0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Next K5,100.01 but not exceeding K7,100.00</td>
+                                            <td>0</td>
+                                            <td>20%</td>
+                                            <td>0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Next K7,100.01 but not exceeding K9,200.00</td>
+                                            <td>0</td>
+                                            <td>30%</td>
+                                            <td>0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>K9,200.01 and Above</td>
+                                            <td>0</td>
+                                            <td>37%</td>
+                                            <td>0</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="note">Note: Gross pay shows the tax band category used to calculate your tax</p>
+                        </div>
+
+                      
+                        <div class="form-actions">
+                            <button type="button" class="clear-btn">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
